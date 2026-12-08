@@ -288,7 +288,7 @@ applyLanguage(savedLanguage === "en" ? "en" : "zh");
         ? (document.documentElement.lang === "en" ? "Event date: " : "活动日期：") + poster.eventDate
         : poster.recurring
           ? (document.documentElement.lang === "en" ? "Recurring event" : "定期活动")
-          : (document.documentElement.lang === "en" ? "Regular activity" : "定期活动");
+          : (document.documentElement.lang === "en" ? "See poster for details" : "详情请查看海报");
       caption.append(title, detail);
       figure.append(img, caption);
       grid.append(figure);
