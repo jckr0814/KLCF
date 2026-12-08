@@ -1,5 +1,11 @@
 [
   {
+    "src": "Posters/ChristmasEve.jpg",
+    "title": "平安夜慰劳晚餐聚会",
+    "eventDate": null,
+    "recurring": false
+  },
+  {
     "src": "Posters/Christmas.jpg",
     "title": "圣诞欢庆聚会",
     "eventDate": null,
@@ -28,11 +34,5 @@
     "title": "快乐小组",
     "eventDate": null,
     "recurring": true
-  },
-  {
-    "src": "Posters/ChristmasEve.jpg",
-    "title": "平安夜慰劳晚餐聚会",
-    "eventDate": null,
-    "recurring": false
   }
 ]
