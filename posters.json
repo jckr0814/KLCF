@@ -1,7 +1,7 @@
 [
   {
     "src": "Posters/Christmas.jpg",
-    "title": "Christmas",
+    "title": "圣诞欢庆聚会",
     "eventDate": null,
     "recurring": false
   },
@@ -31,7 +31,7 @@
   },
   {
     "src": "Posters/ChristmasEve.jpg",
-    "title": "Christmas Eve",
+    "title": "平安夜慰劳晚餐聚会",
     "eventDate": null,
     "recurring": false
   }
