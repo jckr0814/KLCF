@@ -1,5 +1,11 @@
 [
   {
+    "src": "Posters/Christmas.jpg",
+    "title": "Christmas",
+    "eventDate": null,
+    "recurring": false
+  },
+  {
     "src": "Posters/Setapak小组.jpeg",
     "title": "Setapak小组",
     "eventDate": null,
