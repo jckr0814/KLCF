@@ -28,5 +28,11 @@
     "title": "快乐小组",
     "eventDate": null,
     "recurring": false
+  },
+  {
+    "src": "Posters/ChristmasEve.jpg",
+    "title": "Christmas Eve",
+    "eventDate": null,
+    "recurring": false
   }
 ]
